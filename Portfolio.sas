@@ -42,7 +42,7 @@ RUN;
 /* Perform two-sample T-test, in this test null hypothesis is that is no significant difference
 in the mean value of mortality rate between child and adults so HO=0. This test is run at of
 significance level of 0.05, ALPHA=.05*/
-PROC TTEST DATA=WORK.SAS HO=0 SIDES=2 ALPHA=.05;
+PROC TTEST DATA=WORK.SAS H0=0 SIDES=2 ALPHA=.05;
 	CLASS Flag;
 	VAR Count;
 RUN;
